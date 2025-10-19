@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.profile-card {
+    width: 340px;
+    height: 440px;
+    border: 0px solid #000;
+    border-radius: 15px;
+    box-shadow: 0 0px 100px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    background-color: #f9f9f9;
+    overflow: hidden;
+}
+
+.Image img {
+    width: 100px;
+    height: 100px;
+    border: 5px solid white;
+    outline: 5px solid #1877F2;
+    border-radius: 50%;
+    box-shadow: 0 0px 50px rgba(0, 0, 0, 0.1);
+    position: relative;
+    top: 20px;
+}
+
+.Image {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    background-color: #1877F2;
+    flex: 1;
+}
+
+.info {
+    flex: 2;
+}
+
+.Name {
+    font-size: 24px;
+}
+
+.Position {
+    font-size: 14px;
+}
+
+.Acc {
+    display: inline-block;
+    text-decoration: none; /* prevent link underline showing under icons */
+}
+
+.Acc a {
+    text-decoration: none;
+    outline: none; /* remove focus outline if any (consider accessibility) */
+}
+
+.icon {
+    border: 0;
+    width: 30px;
+    height: 30px;
+    margin: 10px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.icon:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.but {
+    height: 30px;
+    width: 100px;
+    margin: 5px;
+    color: white;
+    background-color: #1877F2;
+    border: none;
+    border-radius: 15px;
+    font-weight: 400;
+}
+
+.but:hover {
+    background-color: #145DBF;
+    cursor: pointer;
+}
+
+.icon2 {
+    width: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: relative;
+    top: 5px;
+}
+
+.number {
+    font-size: 16px;
+}
+
+.acc {
+    display: inline-block;
+    padding-right: 10px;
+    padding-left: 10px;
+    border-right: 1px solid gray;
+}
+.acc:last-child {
+    border-right: none;
+}
